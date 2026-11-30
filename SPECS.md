@@ -39,6 +39,7 @@
 - TypeScript
 - Vite
 - TanStack Router
+- `@tanstack/router-plugin` with `TanStackRouterVite()`
 - Tailwind CSS
 - DaisyUI
 - Vercel
@@ -46,7 +47,11 @@
 ## Project conventions
 
 - Atomic components live under `src/components`
-- Routes live under `src/routes`
+- File-based routes live under `src/routes`
+- The root layout lives in `src/routes/__root.tsx`
+- The generated route tree is `src/routeTree.gen.ts`
+- The router is created in `src/router.tsx` from the generated route tree
+- Keep `TanStackRouterVite()` configured in `vite.config.ts`
 - Keep reusable SVG icons in atomic components
 - Use real links for contact and social profiles
 

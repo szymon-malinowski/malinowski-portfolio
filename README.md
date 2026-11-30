@@ -17,6 +17,7 @@ The interface uses a Linux Mint-inspired palette with charcoal backgrounds, gray
 - TypeScript
 - Vite
 - TanStack Router
+- `@tanstack/router-plugin` with file-based routing
 - Tailwind CSS
 - DaisyUI
 
@@ -28,6 +29,10 @@ Install dependencies and start the local development server:
 npm install
 npm run dev
 ```
+
+## Routing
+
+Routes use TanStack Router's file-based setup. The root layout lives at `src/routes/__root.tsx`, the home route at `src/routes/index.tsx`, and the generated route tree at `src/routeTree.gen.ts`. The Vite plugin keeps the generated route tree synchronized during development.
 
 ## Validation
 

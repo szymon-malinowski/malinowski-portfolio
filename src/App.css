@@ -52,7 +52,7 @@ main { overflow: hidden; background: #111512 radial-gradient(circle at 78% 12%, 
 .project-card small { margin-top:6px; color:#7b7870; font:500 10px 'DM Mono'; text-transform:uppercase; letter-spacing:.06em; }
 .project-card svg { width:18px; color:#ff0000; }
 
-/* Matrix-inspired contrast theme */
+/* Linux Mint-inspired contrast theme */
 .nav, .contact-strip, footer { border-color: #29345e; }
 .brand-mark, .eyebrow-dot { background: #8be9fd; color: #070b1f; }
 .nav-links a:not(.nav-cta), .hero-intro, .profile-copy, .detail, .company, .contact-strip, footer { color: #aeb9dc; }
