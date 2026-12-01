@@ -1,15 +1,17 @@
 import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import babel from '@rolldown/plugin-babel'
 import tailwindcss from '@tailwindcss/vite'
-import { TanStackRouterVite } from '@tanstack/router-plugin/vite'
+import { tanstackStart } from '@tanstack/react-start/plugin/vite'
+import { nitro } from 'nitro/vite'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
+    tanstackStart(),
+    nitro(),
     react(),
     babel({ presets: [reactCompilerPreset()] }),
     tailwindcss(),
-    TanStackRouterVite(),
   ],
 })
