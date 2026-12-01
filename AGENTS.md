@@ -6,7 +6,7 @@
 - Preserve factual resume details from `notes/Szymon_Malinowski_FlowCV_Resume_2026-06-19.pdf`; do not invent employers, dates, qualifications, or experience.
 - My Linkedin: `https://www.linkedin.com/in/szymon-malinowski-89605b382/`
 - My GitHub: `https://github.com/szymon-malinowski`
-- Use the existing React + Vite setup with TanStack Router, Tailwind CSS, and DaisyUI.
+- Use the existing React + Vite setup with TanStack Start, Tailwind CSS, and DaisyUI.
 - Implement TanStack Router fully with a file-based route tree, a root route/layout at `src/routes/__root.tsx`, generated `src/routeTree.gen.ts`, and `TanStackRouterVite()` in `vite.config.ts`.
 - Keep the browser/page title as `Malinowski Portfolio`.
 - Keep the Linux Mint-inspired visual direction: charcoal backgrounds, gray surfaces, Mint green accents (`#a4d65e`), high contrast, and restrained typography.

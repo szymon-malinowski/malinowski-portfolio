@@ -38,7 +38,7 @@
 - React
 - TypeScript
 - Vite
-- TanStack Router
+- TanStack Start
 - `@tanstack/router-plugin` with `TanStackRouterVite()`
 - Tailwind CSS
 - DaisyUI
