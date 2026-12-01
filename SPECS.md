@@ -20,7 +20,8 @@
 
 - Top navigation with About, Experience, Education, Projects, and Contact
 - Hero with portrait, internship availability, and contact actions
-- Contact strip with email, phone, location, LinkedIn, and GitHub
+- GitHub and LinkedIn links directly below the portrait
+- Contact form with name, email, message, and mailto submission
 - Profile, skills, languages, and certificates
 - Experience timeline
 - Education list
@@ -38,7 +39,8 @@
 - React
 - TypeScript
 - Vite
-- TanStack Router
+- TanStack Start
+- TanStack Start Vite plugin
 - Tailwind CSS
 - DaisyUI
 - Vercel
@@ -46,13 +48,22 @@
 ## Project conventions
 
 - Atomic components live under `src/components`
-- Routes live under `src/routes`
+- File-based routes live under `src/routes`
+- The root layout lives in `src/routes/__root.tsx`
+- The generated route tree is `src/routeTree.gen.ts`
+- The router is created in `src/router.tsx` from the generated route tree
+- Keep the TanStack Start Vite plugin configured in `vite.config.ts`
 - Keep reusable SVG icons in atomic components
 - Use real links for contact and social profiles
+- Keep Jest tests in `tests/` and run them with `npm test`
 
 ## Validation
 
 ```bash
 npm run build
 npm run lint
+```
+
+```bash
+npm test
 ```

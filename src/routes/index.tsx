@@ -1,7 +1,33 @@
-import { createRootRoute, createRoute, createRouter } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import App from "../App";
-const rootRoute = createRootRoute({ component: App });
-const indexRoute = createRoute({ getParentRoute: () => rootRoute, path: "/" });
-const routeTree = rootRoute.addChildren([indexRoute]);
-export const router = createRouter({ routeTree });
-declare module "@tanstack/react-router" { interface Register { router: typeof router; } }
+import { supabase } from "../utils/supabase";
+
+export const Route = createFileRoute("/")({
+  loader: async () => {
+    const { data: todos, error } = await supabase.from("todos").select();
+    return { todos: todos ?? [], todosError: error?.message ?? null };
+  },
+  component: Home,
+});
+
+function Home() {
+  const { todos, todosError } = Route.useLoaderData();
+
+  return (
+    <>
+      <App />
+      <section className="todos" aria-labelledby="todos-title">
+        <h2 id="todos-title">Todo list</h2>
+        {todosError ? (
+          <p>Todos are temporarily unavailable.</p>
+        ) : (
+          <ul>
+            {todos.map((todo) => (
+              <li key={todo.id}>{todo.name}</li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </>
+  );
+}
