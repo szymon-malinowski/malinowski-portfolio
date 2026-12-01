@@ -1,4 +1,6 @@
 import "./App.css";
+import { useState } from "react";
+import { useForm } from "@tanstack/react-form";
 import { Icon } from "./components/atoms/Icon";
 import { SectionTitle } from "./components/atoms/SectionTitle";
 import portrait from "./assets/my-photo.jpg";
@@ -57,6 +59,41 @@ const education = [
   ],
 ];
 
+function ContactForm() {
+  const [submitted, setSubmitted] = useState(false);
+  const form = useForm({
+    defaultValues: { name: "", email: "", message: "" },
+    onSubmit: async ({ value }) => {
+      const subject = encodeURIComponent(`Portfolio message from ${value.name}`);
+      const body = encodeURIComponent(`${value.message}\n\nReply to: ${value.email}`);
+      window.location.href = `mailto:szymon.malinowski@gmx.de?subject=${subject}&body=${body}`;
+      setSubmitted(true);
+    },
+  });
+
+  return (
+    <section className="contact-form-section" id="contact">
+      <SectionTitle>Contact</SectionTitle>
+      <p className="contact-form-intro">Have a project or internship opportunity? Send a message.</p>
+      <form className="contact-form" onSubmit={(event) => { event.preventDefault(); form.handleSubmit(); }}>
+        <div className="form-grid">
+          <form.Field name="name" validators={{ onChange: ({ value }) => value.trim() ? undefined : "Please enter your name." }}>
+            {(field) => <label>Name<input name={field.name} value={field.state.value} onBlur={field.handleBlur} onChange={(event) => field.handleChange(event.target.value)} autoComplete="name" />{field.state.meta.errors[0] && <small>{field.state.meta.errors[0]}</small>}</label>}
+          </form.Field>
+          <form.Field name="email" validators={{ onChange: ({ value }) => /\S+@\S+\.\S+/.test(value) ? undefined : "Please enter a valid email." }}>
+            {(field) => <label>Email<input name={field.name} type="email" value={field.state.value} onBlur={field.handleBlur} onChange={(event) => field.handleChange(event.target.value)} autoComplete="email" />{field.state.meta.errors[0] && <small>{field.state.meta.errors[0]}</small>}</label>}
+          </form.Field>
+        </div>
+        <form.Field name="message" validators={{ onChange: ({ value }) => value.trim() ? undefined : "Please enter a message." }}>
+          {(field) => <label>Message<textarea name={field.name} value={field.state.value} onBlur={field.handleBlur} onChange={(event) => field.handleChange(event.target.value)} rows={5} />{field.state.meta.errors[0] && <small>{field.state.meta.errors[0]}</small>}</label>}
+        </form.Field>
+        <button className="button button-dark" type="submit">Open email <Icon name="arrow" /></button>
+        {submitted && <p className="form-success" role="status">Your email client should open with the message prepared.</p>}
+      </form>
+    </section>
+  );
+}
+
 function App() {
   return (
     <main>
@@ -69,7 +106,7 @@ function App() {
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#projects">Projects</a>
-          <a className="nav-cta" href="mailto:szymon.malinowski@gmx.de">
+          <a className="nav-cta" href="#contact">
             Contact <Icon name="arrow" />
           </a>
         </div>
@@ -252,6 +289,7 @@ function App() {
               <span>Video games</span>
             </div>
           </section>
+          <ContactForm />
         </div>
       </section>
       <footer>
