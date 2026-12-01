@@ -36,7 +36,6 @@ Routes use TanStack Router's file-based setup. The root layout lives at `src/rou
 
 ## Supabase
 
-The home route loads records from the Supabase `todos` table through `src/utils/supabase.ts`. Copy `.env.example` to `.env` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY` before starting the app. For Vercel, add the same variables in the project’s Environment Variables settings.
 
 ## Validation
 
@@ -46,3 +45,4 @@ Run the production build and linter before handoff:
 npm run build
 npm run lint
 ```
+The home route loads records from the Supabase `todos` table through `src/utils/supabase.ts`. Copy `.env.example` to `.env` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY` before starting the app. For Vercel, add the same variables in the project’s Environment Variables settings.

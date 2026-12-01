@@ -1,12 +1,7 @@
-import type { ReactNode } from "react";
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { createRootRoute, Outlet } from "@tanstack/react-router";
 
 function RootLayout() {
-  return <RootDocument><Outlet /></RootDocument>;
-}
-
-function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="en"><head><HeadContent /></head><body>{children}<Scripts /></body></html>;
+  return <Outlet />;
 }
 
 export const Route = createRootRoute({

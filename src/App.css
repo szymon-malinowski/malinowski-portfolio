@@ -119,4 +119,9 @@ main { overflow: hidden; background: #111512 radial-gradient(circle at 78% 12%, 
 .contact-form input:focus, .contact-form textarea:focus { outline:2px solid #a4d65e; outline-offset:2px; border-color:#a4d65e; }
 .contact-form small { color:#ff9b9b; font:400 11px 'Manrope'; text-transform:none; letter-spacing:normal; }
 .form-success { color:#a4d65e; font-size:13px; margin:0; }
+.contact-form .button { width:max-content; padding:11px 14px; font-size:11px; gap:10px; }
 @media (min-width: 761px) { .form-grid { grid-template-columns:1fr 1fr; } }
+ .hero-social { display:flex; justify-content:center; gap:14px; margin-top:18px; width:220px; }
+ .hero-social a { display:flex; align-items:center; gap:7px; color:#e8eee8; font:600 12px 'DM Mono', monospace; }
+ .hero-social a:hover { color:#a4d65e; }
+ .hero-social svg { width:18px; height:18px; color:#a4d65e; }
