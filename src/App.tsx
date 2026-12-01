@@ -147,12 +147,6 @@ function App() {
       </section>
 
       <section className="contact-strip">
-        <a href="mailto:szymon.malinowski@gmx.de">
-          <Icon name="mail" /> szymon.malinowski@gmx.de
-        </a>
-        <a href="tel:+491781423666">
-          <Icon name="phone" /> +49 178 1423 666
-        </a>
         <span>
           <Icon name="pin" /> Essen, Germany
         </span>
