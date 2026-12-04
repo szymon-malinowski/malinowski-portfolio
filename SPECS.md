@@ -21,7 +21,8 @@
 - Top navigation with About, Experience, Education, Projects, and Contact
 - Hero with portrait, internship availability, and contact actions
 - GitHub and LinkedIn links directly below the portrait
-- Contact form with name, email, message, and mailto submission
+- Contact form with name, email, and message fields
+- Contact form submissions stored in the Supabase `contact_messages` table
 - Profile, skills, languages, and certificates
 - Experience timeline
 - Education list

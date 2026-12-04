@@ -41,7 +41,7 @@ The home route loads records from the Supabase `todos` table through `src/utils/
 
 ## Contact form
 
-The contact form is located in the Contact section. “Get in touch” scrolls to it, and submitting the form opens a prefilled email in the visitor's mail client.
+The contact form is located in the Contact section. “Get in touch” scrolls to it, and submitting the form inserts the name, email, and message into Supabase. Run [`contact_messages.sql`](contact_messages.sql) in the Supabase SQL Editor once before using the form.
 
 ## Testing
 

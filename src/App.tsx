@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Icon } from "./components/atoms/Icon";
 import { SectionTitle } from "./components/atoms/SectionTitle";
 import portrait from "./assets/my-photo.jpg";
+import { supabase } from "./utils/supabase";
 
 const experience = [
   {
@@ -59,17 +60,23 @@ const education = [
 ];
 
 function ContactForm() {
-  const [submitted, setSubmitted] = useState(false);
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const values = new FormData(event.currentTarget);
     const name = String(values.get("name") ?? "");
     const email = String(values.get("email") ?? "");
     const message = String(values.get("message") ?? "");
-    const subject = encodeURIComponent(`Portfolio message from ${name}`);
-    const body = encodeURIComponent(`${message}\n\nReply to: ${email}`);
-    window.location.href = `mailto:szymon.malinowski@gmx.de?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+    setStatus("sending");
+
+    const { error } = await supabase.from("contact_messages").insert({ name, email, message });
+    if (error) {
+      setStatus("error");
+      return;
+    }
+
+    setStatus("success");
+    event.currentTarget.reset();
   };
 
   return (
@@ -82,8 +89,11 @@ function ContactForm() {
           <label>Email<input name="email" type="email" autoComplete="email" /></label>
         </div>
         <label>Message<textarea name="message" rows={5} /></label>
-        <button className="button button-dark" type="submit">Send message <Icon name="arrow" /></button>
-        {submitted && <p className="form-success" role="status">Your email client should open with the message prepared.</p>}
+        <button className="button button-dark" type="submit" disabled={status === "sending"}>
+          {status === "sending" ? "Sending…" : "Send message"} <Icon name="arrow" />
+        </button>
+        {status === "success" && <p className="form-success" role="status">Your message was sent successfully.</p>}
+        {status === "error" && <p className="form-error" role="alert">Your message could not be sent. Please try again.</p>}
       </form>
     </section>
   );
