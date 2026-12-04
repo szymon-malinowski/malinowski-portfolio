@@ -15,6 +15,6 @@
   - `https://visit-poland.vercel.app/`
   - `https://web-snake-delta.vercel.app/`
 - Keep the hero's “Get in touch” action linked to `#contact`; place GitHub and LinkedIn directly below the portrait.
-- Keep the contact form usable with native fields and a mailto submission flow.
+- Keep the contact form usable with native fields and insert submissions into Supabase `contact_messages`.
 - Maintain Jest tests under `tests/` and keep `npm test` passing.
 - Validate changes with `npm run build` and `npm run lint` before handoff.

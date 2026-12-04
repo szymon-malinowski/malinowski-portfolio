@@ -1,6 +1,10 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import App from "../src/App";
 
+jest.mock("../src/utils/supabase", () => ({
+  supabase: { from: jest.fn(() => ({ insert: jest.fn().mockResolvedValue({ error: null }) })) },
+}));
+
 describe("portfolio contact form", () => {
   it("allows users to type into every contact field", () => {
     render(<App />);
