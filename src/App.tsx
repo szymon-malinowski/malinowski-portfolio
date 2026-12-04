@@ -1,9 +1,7 @@
 import "./App.css";
-import { useState } from "react";
 import { Icon } from "./components/atoms/Icon";
 import { SectionTitle } from "./components/atoms/SectionTitle";
 import portrait from "./assets/my-photo.jpg";
-import { supabase } from "./utils/supabase";
 
 const experience = [
   {
@@ -59,46 +57,6 @@ const education = [
   ],
 ];
 
-function ContactForm() {
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
-  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    const values = new FormData(event.currentTarget);
-    const name = String(values.get("name") ?? "");
-    const email = String(values.get("email") ?? "");
-    const message = String(values.get("message") ?? "");
-    setStatus("sending");
-
-    const { error } = await supabase.from("contact_messages").insert({ name, email, message });
-    if (error) {
-      setStatus("error");
-      return;
-    }
-
-    setStatus("success");
-    event.currentTarget.reset();
-  };
-
-  return (
-    <section className="contact-form-section" id="contact">
-      <SectionTitle>Contact</SectionTitle>
-      <p className="contact-form-intro">Have a project or internship opportunity? Send a message.</p>
-      <form className="contact-form" onSubmit={handleSubmit}>
-        <div className="form-grid">
-          <label>Name<input type="text" name="name" autoComplete="name" /></label>
-          <label>Email<input name="email" type="email" autoComplete="email" /></label>
-        </div>
-        <label>Message<textarea name="message" rows={5} /></label>
-        <button className="button button-dark" type="submit" disabled={status === "sending"}>
-          {status === "sending" ? "Sending…" : "Send message"} <Icon name="arrow" />
-        </button>
-        {status === "success" && <p className="form-success" role="status">Your message was sent successfully.</p>}
-        {status === "error" && <p className="form-error" role="alert">Your message could not be sent. Please try again.</p>}
-      </form>
-    </section>
-  );
-}
-
 function App() {
   return (
     <main>
@@ -111,7 +69,7 @@ function App() {
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
           <a href="#projects">Projects</a>
-          <a className="nav-cta" href="#contact">
+          <a className="nav-cta" href="mailto:szymon.malinowski@gmx.de">
             Contact <Icon name="arrow" />
           </a>
         </div>
@@ -137,7 +95,7 @@ function App() {
             <a className="button button-dark" href="#experience">
               Explore my journey <Icon name="arrow" />
             </a>
-            <a className="text-link" href="#contact">
+            <a className="text-link" href="mailto:szymon.malinowski@gmx.de">
               Get in touch <Icon name="arrow" />
             </a>
           </div>
@@ -272,7 +230,6 @@ function App() {
               <span>Video games</span>
             </div>
           </section>
-          <ContactForm />
         </div>
       </section>
       <footer>

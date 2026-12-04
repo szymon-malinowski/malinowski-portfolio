@@ -21,8 +21,7 @@
 - Top navigation with About, Experience, Education, Projects, and Contact
 - Hero with portrait, internship availability, and contact actions
 - GitHub and LinkedIn links directly below the portrait
-- Contact form with name, email, and message fields
-- Contact form submissions stored in the Supabase `contact_messages` table
+- Contact and Get in touch links open a new email addressed to Szymon
 - Profile, skills, languages, and certificates
 - Experience timeline
 - Education list
@@ -57,6 +56,7 @@
 - Keep reusable SVG icons in atomic components
 - Use real links for contact and social profiles
 - Keep Jest tests in `tests/` and run them with `npm test`
+- Do not include Supabase, Todo data loading, contact forms, or SQL schemas
 
 ## Validation
 

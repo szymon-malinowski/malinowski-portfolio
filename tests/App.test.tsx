@@ -1,26 +1,13 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import App from "../src/App";
 
-jest.mock("../src/utils/supabase", () => ({
-  supabase: { from: jest.fn(() => ({ insert: jest.fn().mockResolvedValue({ error: null }) })) },
-}));
-
-describe("portfolio contact form", () => {
-  it("allows users to type into every contact field", () => {
+describe("portfolio page", () => {
+  it("renders the hero and social links", () => {
     render(<App />);
 
-    fireEvent.change(screen.getByLabelText("Name"), { target: { value: "Szymon" } });
-    fireEvent.change(screen.getByLabelText("Email"), { target: { value: "szymon@example.com" } });
-    fireEvent.change(screen.getByLabelText("Message"), { target: { value: "Hello" } });
-
-    expect(screen.getByLabelText("Name")).toHaveValue("Szymon");
-    expect(screen.getByLabelText("Email")).toHaveValue("szymon@example.com");
-    expect(screen.getByLabelText("Message")).toHaveValue("Hello");
-  });
-
-  it("links Get in touch to the contact form", () => {
-    render(<App />);
-
-    expect(screen.getByRole("link", { name: /get in touch/i })).toHaveAttribute("href", "#contact");
+    expect(screen.getByRole("heading", { name: /building the web/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /linkedin/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /github/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /contact/i })).toHaveAttribute("href", "mailto:szymon.malinowski@gmx.de");
   });
 });
