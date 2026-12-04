@@ -33,15 +33,13 @@ npm run dev
 
 ## Routing
 
-Routes use TanStack Router's file-based setup. The root layout lives at `src/routes/__root.tsx`, the home route at `src/routes/index.tsx`, and the generated route tree at `src/routeTree.gen.ts`. The Vite plugin keeps the generated route tree synchronized during development.
+Routes use TanStack Router's file-based setup. The root SSR document lives at `src/routes/__root.tsx`, the home route at `src/routes/index.tsx`, and the generated route tree at `src/routeTree.gen.ts`. TanStack Start owns the document bootstrap and the Vite plugin keeps the generated route tree synchronized during development.
 
-## Supabase
+Global styles are imported by the root route so they are included in both server-rendered and client-rendered pages.
 
-The home route loads records from the Supabase `todos` table through `src/utils/supabase.ts`. Copy `.env.example` to `.env` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY` before starting the app. These values are also required in Vercel Environment Variables.
+## Contact
 
-## Contact form
-
-The contact form is located in the Contact section. “Get in touch” scrolls to it, and submitting the form inserts the name, email, and message into Supabase. Run [`contact_messages.sql`](contact_messages.sql) in the Supabase SQL Editor once before using the form.
+The Contact and Get in touch links open a new email addressed to `szymon.malinowski@gmx.de`. There is no contact form or database integration.
 
 ## Testing
 
