@@ -92,42 +92,42 @@ var public_assets_data_default = {
 	"/assets/index-C_p8AmRg.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"466a-G/o6D4mM6zRu/DVGlfiYlDbzkwg\"",
-		"mtime": "2026-12-05T15:58:21.073Z",
+		"mtime": "2026-12-05T16:14:42.060Z",
 		"size": 18026,
 		"path": "../public/assets/index-C_p8AmRg.css"
 	},
-	"/assets/index-ClCXP9tK.js": {
+	"/assets/index-UIv05_j2.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"53862-M7e2Bfzwhl312pZ8vSinmdhT2IY\"",
-		"mtime": "2026-12-05T15:58:21.071Z",
-		"size": 342114,
-		"path": "../public/assets/index-ClCXP9tK.js"
+		"etag": "\"53acc-ClBxS7CTowAkBwPB6dOLynzLWaI\"",
+		"mtime": "2026-12-05T16:14:42.059Z",
+		"size": 342732,
+		"path": "../public/assets/index-UIv05_j2.js"
 	},
 	"/assets/my-photo-B8FlffdB.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4213d-j3rYTa2Gps4K3ZcLYGMZiwdVnNE\"",
-		"mtime": "2026-12-05T15:58:21.073Z",
+		"mtime": "2026-12-05T16:14:42.060Z",
 		"size": 270653,
 		"path": "../public/assets/my-photo-B8FlffdB.jpg"
+	},
+	"/assets/routes-A0PVDure.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"205d-YJBm8sG/4wlJ0DPDtwOWdBg3MuY\"",
+		"mtime": "2026-12-05T16:14:42.060Z",
+		"size": 8285,
+		"path": "../public/assets/routes-A0PVDure.js"
 	},
 	"/assets/routes-C8F_Epp6.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"249c-AoFTLaJAe59VCdnrD1BdyZnX6Zc\"",
-		"mtime": "2026-12-05T15:58:21.073Z",
+		"mtime": "2026-12-05T16:14:42.060Z",
 		"size": 9372,
 		"path": "../public/assets/routes-C8F_Epp6.css"
-	},
-	"/assets/routes-Ccj1BGIf.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"205d-+MAMXoMbjR49KBp//+AN8JiWBsQ\"",
-		"mtime": "2026-12-05T15:58:21.073Z",
-		"size": 8285,
-		"path": "../public/assets/routes-Ccj1BGIf.js"
 	},
 	"/favicon.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"35d-U98xvTbXiFgisFCK3wpXrca0kNk\"",
-		"mtime": "2026-12-05T15:58:21.349Z",
+		"mtime": "2026-12-05T16:14:42.244Z",
 		"size": 861,
 		"path": "../public/favicon.svg"
 	}

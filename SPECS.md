@@ -39,8 +39,7 @@
 - React
 - TypeScript
 - Vite
-- TanStack Start
-- TanStack Start Vite plugin
+- TanStack Router
 - Tailwind CSS
 - DaisyUI
 - Vercel
@@ -52,7 +51,8 @@
 - The root layout lives in `src/routes/__root.tsx`
 - The generated route tree is `src/routeTree.gen.ts`
 - The router is created in `src/router.tsx` from the generated route tree
-- Keep the TanStack Start Vite plugin configured in `vite.config.ts`
+- Keep the standard Vite React plugin configured in `vite.config.ts`
+- Mount the app from `src/main.tsx` into the `#root` element in `index.html`
 - Keep reusable SVG icons in atomic components
 - Use real links for contact and social profiles
 - Keep Jest tests in `tests/` and run them with `npm test`
