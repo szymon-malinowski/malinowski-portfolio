@@ -17,7 +17,7 @@ The interface uses a Linux Mint-inspired palette with charcoal backgrounds, gray
 - TypeScript
 - Vite
 - TanStack Router
-- TanStack Start with file-based routing
+- TanStack Router with file-based routing
 - Tailwind CSS
 - DaisyUI
 - Jest and React Testing Library
@@ -33,9 +33,9 @@ npm run dev
 
 ## Routing
 
-Routes use TanStack Router's file-based setup. The root SSR document lives at `src/routes/__root.tsx`, the home route at `src/routes/index.tsx`, and the generated route tree at `src/routeTree.gen.ts`. TanStack Start owns the document bootstrap and the Vite plugin keeps the generated route tree synchronized during development.
+Routes use TanStack Router's file-based setup. The root route lives at `src/routes/__root.tsx`, the home route at `src/routes/index.tsx`, and the generated route tree at `src/routeTree.gen.ts`. Vite owns the browser entry in `src/main.tsx`, while `src/router.tsx` creates the router.
 
-Global styles are imported by the root route so they are included in both server-rendered and client-rendered pages.
+Global styles are imported by the root route and the app is mounted into the `#root` element in `index.html`.
 
 ## Contact
 
@@ -47,6 +47,13 @@ Run the Jest test suite:
 
 ```bash
 npm test
+```
+
+Start the production preview after building:
+
+```bash
+npm run build
+npm start
 ```
 
 ## Validation
