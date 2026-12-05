@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build && tsc --noEmit",
     "test": "jest --runInBand",
-    "lint": "oxlint",
+    "lint": "oxlint src tests vite.config.ts",
     "preview": "vite preview",
     "start": "node .output/server/index.mjs"
   },

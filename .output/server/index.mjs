@@ -89,38 +89,45 @@ function d(e, ...t) {
 }
 // #nitro/virtual/public-assets-data
 var public_assets_data_default = {
-	"/assets/index-86gAeimL.js": {
+	"/assets/index-C_p8AmRg.css": {
+		"type": "text/css; charset=utf-8",
+		"etag": "\"466a-G/o6D4mM6zRu/DVGlfiYlDbzkwg\"",
+		"mtime": "2026-12-05T15:35:06.453Z",
+		"size": 18026,
+		"path": "../public/assets/index-C_p8AmRg.css"
+	},
+	"/assets/index-ClCXP9tK.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"88ee3-aCRPGuNlgwHlZZ+Er2wGD9feNWw\"",
-		"mtime": "2026-12-01T18:56:17.536Z",
-		"size": 560867,
-		"path": "../public/assets/index-86gAeimL.js"
+		"etag": "\"53862-M7e2Bfzwhl312pZ8vSinmdhT2IY\"",
+		"mtime": "2026-12-05T15:35:06.452Z",
+		"size": 342114,
+		"path": "../public/assets/index-ClCXP9tK.js"
 	},
 	"/assets/my-photo-B8FlffdB.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4213d-j3rYTa2Gps4K3ZcLYGMZiwdVnNE\"",
-		"mtime": "2026-12-01T18:56:17.536Z",
+		"mtime": "2026-12-05T15:35:06.453Z",
 		"size": 270653,
 		"path": "../public/assets/my-photo-B8FlffdB.jpg"
 	},
-	"/assets/routes-BRXGcmoG.css": {
+	"/assets/routes-C8F_Epp6.css": {
 		"type": "text/css; charset=utf-8",
-		"etag": "\"2751-tUntaA0ygo6FDUyxIYNT9x8KwDo\"",
-		"mtime": "2026-12-01T18:56:17.536Z",
-		"size": 10065,
-		"path": "../public/assets/routes-BRXGcmoG.css"
+		"etag": "\"249c-AoFTLaJAe59VCdnrD1BdyZnX6Zc\"",
+		"mtime": "2026-12-05T15:35:06.453Z",
+		"size": 9372,
+		"path": "../public/assets/routes-C8F_Epp6.css"
 	},
-	"/assets/routes-DTw321qK.js": {
+	"/assets/routes-Ccj1BGIf.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"10253-xvttks53n6X792RNP2Kc78D833k\"",
-		"mtime": "2026-12-01T18:56:17.536Z",
-		"size": 66131,
-		"path": "../public/assets/routes-DTw321qK.js"
+		"etag": "\"205d-+MAMXoMbjR49KBp//+AN8JiWBsQ\"",
+		"mtime": "2026-12-05T15:35:06.453Z",
+		"size": 8285,
+		"path": "../public/assets/routes-Ccj1BGIf.js"
 	},
 	"/favicon.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"35d-U98xvTbXiFgisFCK3wpXrca0kNk\"",
-		"mtime": "2026-12-01T18:56:17.655Z",
+		"mtime": "2026-12-05T15:35:06.622Z",
 		"size": 861,
 		"path": "../public/favicon.svg"
 	}
