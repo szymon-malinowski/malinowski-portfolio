@@ -220,6 +220,18 @@ function App() {
                 </span>
                 <Icon name="arrow" />
               </a>
+              <a
+                className="project-card"
+                href="https://dune-fanpage.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>
+                  <strong>Dune Fanpage</strong>
+                  <small>Live project · Vercel deployment</small>
+                </span>
+                <Icon name="arrow" />
+              </a>
             </div>
           </section>
           <section className="interests">
